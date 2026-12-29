@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+assets/freedoom/*.wad
+music_ost/build/
+emu/
+run/*.exe
+run/*.obj
+run/_*
+run/*.avi
+run/*.log
